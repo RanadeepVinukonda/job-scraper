@@ -1,8 +1,8 @@
 {
-  "jobs_scraped": 6315,
-  "valid_apply_urls": 6315,
+  "jobs_scraped": 6285,
+  "valid_apply_urls": 6285,
   "invalid_apply_urls": 0,
-  "valid_logos_primary": 6315,
+  "valid_logos_primary": 6285,
   "valid_logos_fallback": 0,
   "valid_logos_default": 0
 }
